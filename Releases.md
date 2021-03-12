@@ -2,7 +2,7 @@
 
 - Fixed names clashing with other Unreal plugins classes
 - Added ability to create Characters and assign Classes to Characters
-- Please Note: Some blueprints might breaking with this update. We will try to avoid this in the future.
+- Please Note: Some blueprints might break with this update. We will try to avoid this in the future.
 
 ## 1.0.1
 
